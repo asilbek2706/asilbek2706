@@ -187,7 +187,7 @@ No activity tracked
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#39](https://github.com/asilbek2706/asilbek2706/pull/39) in [asilbek2706/asilbek2706](https://github.com/asilbek2706/asilbek2706)
+1. 🎉 Merged PR [#2](https://github.com/asilbek2706/hokimiyat/pull/2) in [asilbek2706/hokimiyat](https://github.com/asilbek2706/hokimiyat)
 <!--END_SECTION:activity-->
 
 </details>
