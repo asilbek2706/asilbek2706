@@ -187,7 +187,7 @@ No activity tracked
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/asilbek2706/hokimiyat/pull/2) in [asilbek2706/hokimiyat](https://github.com/asilbek2706/hokimiyat)
+1. 🎉 Merged PR [#2](https://github.com/smart-management-system-for-goverment/hokimiyat/pull/2) in [smart-management-system-for-goverment/hokimiyat](https://github.com/smart-management-system-for-goverment/hokimiyat)
 <!--END_SECTION:activity-->
 
 </details>
